@@ -4,7 +4,7 @@
 
 - 数据文件:[`pool.json`](pool.json)(每个 IP 一行)
 - 收集脚本:[`collect.py`](collect.py)(只用 Python 标准库)
-- 定时任务:[`.github/workflows/collect.yml`](.github/workflows/collect.yml),每小时第 17 分钟(UTC)运行
+- 定时任务:[`.github/workflows/collect.yml`](.github/workflows/collect.yml),每小时第 47 分钟运行
 
 ## 数据格式
 
