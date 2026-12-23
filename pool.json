@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T03:58:55Z",
+ "updated": "2026-12-23T03:59:54Z",
  "window_h": 24,
  "count_now": 2646,
  "count_window": 2646,
@@ -12,7 +12,7 @@
   },
   {
    "source": "bestcf 实时站 https://bestcf.tools12345.com",
-   "updated": "2026-12-23T03:58:50Z",
+   "updated": "2026-12-23T03:59:52Z",
    "count": 56,
    "ok": true,
    "note": "56/56 个列表实时拉取成功",
